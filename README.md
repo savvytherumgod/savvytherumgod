@@ -1,12 +1,25 @@
-# Hi, I'm Daniel 👋
+# Hi, I'm Daniel
 
-UK-based solo builder. I build websites and AI helpers with Grok.
+I'm a UK builder making websites and public Grok Bots with Grok Bot, around a full-time job.
 
-## What I've built
-- **[BinderRadar](https://binderradar.com)**: UK Pokémon and One Piece TCG card prices, with a card scanner and a grading calculator
-- **[Give It A Go](https://giveitagohome.com)**: DIY and home-jobs guides. Snap a job and get a guide or find a local trader
-- **[Board with the Lord](https://boardwiththelord.com)**: Christian surf and skate clothing from the South Coast, UK
-- **Public Grok Bots**: [Pokémon Card Helper](https://x.ai/bot/UCuQfQUYnwi8Fbl8u0nDp), [One Piece Card Helper](https://x.ai/bot/PARL-HhB3usy82WwV7ZHS), [Road Trip Helper UK](https://x.ai/bot/muxtqxwtmT7yy-He0WNOK), [Savvy Sports Helper](https://x.ai/bot/Vip-gUDu1__4t4_4NjD5Z)
+## Websites
+
+- [BinderRadar](https://binderradar.com) — UK Pokémon, One Piece and Lorcana card prices
+- [Board with the Lord](https://boardwiththelord.com) — Christian surf and skate clothing from the South Coast, UK
+- [Give It A Go](https://giveitagohome.com) — DIY and home jobs help
+- [Savvy Sports](https://savvysports.co.uk) — UK sport: what's on, results, where to watch
+
+## Public Grok Bots
+
+- [Pokémon Card Helper by BinderRadar](https://x.ai/bot/UCuQfQUYnwi8Fbl8u0nDp)
+- [One Piece Card Helper](https://x.ai/bot/PARL-HhB3usy82WwV7ZHS)
+- [Road Trip Helper UK](https://x.ai/bot/muxtqxwtmT7yy-He0WNOK) — also listed on [BotYard](https://www.botyard.cloud/bot/road-trip-helper-uk-e0wnok)
+- [Savvy Sports Helper](https://x.ai/bot/Vip-gUDu1__4t4_4NjD5Z)
+
+## Skills
+
+Reusable Grok Bot skill templates for Road Trip Helper UK and the One Piece Card Helper are in [grok-bot-skills](https://github.com/savvytherumgod/grok-bot-skills).
 
 ## Find me
-X: [@SavvytheRumGod](https://x.com/SavvytheRumGod) · [@BinderRadar](https://x.com/BinderRadar)
+
+X: [@SavvytheRumGod](https://x.com/SavvytheRumGod)
