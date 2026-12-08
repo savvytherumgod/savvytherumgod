@@ -15,6 +15,7 @@ I'm a UK builder making websites and public Grok Bots with Grok Bot, around a fu
 - [One Piece Card Helper](https://x.ai/bot/PARL-HhB3usy82WwV7ZHS)
 - [Road Trip Helper UK](https://x.ai/bot/muxtqxwtmT7yy-He0WNOK) — also listed on [BotYard](https://www.botyard.cloud/bot/road-trip-helper-uk-e0wnok)
 - [Savvy Sports Helper](https://x.ai/bot/Vip-gUDu1__4t4_4NjD5Z)
+- [Finance Guru UK](https://x.ai/bot/bp3V45bZKgDAXQ6XLdLOa) — free, plain-English help with UK money problems. General information, not regulated advice
 
 ## Skills
 
